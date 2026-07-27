@@ -1,0 +1,19 @@
+{
+	"node": "n8n-nodes-seerr.seerr",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Utility"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/Izakun/n8n-nodes-seerr#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/Izakun/n8n-nodes-seerr#readme"
+			}
+		]
+	},
+	"alias": ["Seerr", "Overseerr", "Jellyseerr", "media", "requests", "Plex", "Jellyfin", "Emby"]
+}
